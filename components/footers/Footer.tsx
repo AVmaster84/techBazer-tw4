@@ -1,4 +1,4 @@
-pmimport React from "react";
+import React from "react";
 import { Separator } from "../ui/separator";
 import { FaFacebook, FaTwitter } from "react-icons/fa6";
 import { FaInstagramSquare } from "react-icons/fa";
